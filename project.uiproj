@@ -1,0 +1,6 @@
+{
+  "Name": "newProject",
+  "ProjectType": "Process",
+  "Description": "my new data wrangling project",
+  "MainFile": "Main.xaml"
+}

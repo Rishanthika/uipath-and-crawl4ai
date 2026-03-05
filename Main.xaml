@@ -1,0 +1,264 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upap="clr-namespace:UiPath.PDF.Activities.PDF;assembly=UiPath.PDF.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.PDF.Activities.PDF</x:String>
+      <x:String>UiPath.PDF.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>UiPath.PDF.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="897.2,2951.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="fileContent" />
+      <Variable x:TypeArguments="sd2:DataTable" Default="[New System.Data.DataTable]" Name="dt_books" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome All products  Books to Scrape - Sandbo" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,404" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="c42206a1-33cd-41f2-ac93-45f74908381b" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,201.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd2:DataTable" Default="[New System.Data.DataTable]" Name="link" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_books]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Url'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='href'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='img' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,137.6" sap2010:WorkflowViewState.IdRef="NExtractData_3" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="c42206a1-33cd-41f2-ac93-45f74908381b" Version="V5">
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable BrowserURL="https://books.toscrape.com/" DesignTimeRectangle="597, 656, 1125, 2562" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='OL' /&gt;" Guid="e6b19e72-34c8-4f6d-96be-9b788b1d9f2f" InformativeScreenshot="33df41225d078a20880f79fcd14050b7.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='All products | Books to Scrape - Sandbox' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="HsO7guRzG0GmptkB6TzU6Q" IconBase64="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" InformativeScreenshot="64212210a68e1e50988697bcd6ae6055.jpg" Reference="bRXpruAcRUGbSMNmasdgzA/qmYGNWWhq0aZeIroPYnNDA" Selector="&lt;html app='chrome.exe' title='All products | Books to Scrape - Sandbox' /&gt;" Url="https://books.toscrape.com/" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <ui:AppendWriteCsvFile PathResource="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[dt_books]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="Write CSV" FilePath="Output.csv" sap:VirtualizedContainerService.HintSize="451.2,272" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_2" ShouldQuote="True" />
+    <If Condition="[System.IO.File.Exists(&quot;Output.csv&quot;)]" sap:VirtualizedContainerService.HintSize="451.2,513.6" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,280.8" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:RenameFileX FileResource="{x:Null}" OutputFileResource="{x:Null}" DisplayName="Rename File" FilePath="Output.csv" sap:VirtualizedContainerService.HintSize="416,216.8" sap2010:WorkflowViewState.IdRef="RenameFileX_1" KeepExtension="True" NewName="[&quot;Final_renamed_file_&quot; &amp; Now.ToString(&quot;yyyyMMdd_HHmmss&quot;)]" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,94.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="451.2,122.4" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Automation Completed Successfully!&quot; &amp; Environment.NewLine &amp;&#xA;&quot;Total books scraped: &quot; &amp; dt_books.Rows.Count.ToString &amp; Environment.NewLine &amp;&#xA;&quot;File saved as: Final_renamed_file.csv&quot;]" />
+    <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="451.2,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="[&quot;Books scraped: &quot; &amp; dt_books.Rows.Count.ToString]" />
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome (9) WhatsApp" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,1493.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="77dd2815-e475-499e-8260-41fe1d583ea8" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,1300" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_2" />
+            <Delay Duration="00:00:15" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'P'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,197.6" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="77dd2815-e475-499e-8260-41fe1d583ea8" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="55534f78-2694-4d1f-af15-abcf53920de8" ContentHash="-ddzGgO1o0OJdffbbl_Ynw" CvElementArea="115, 238, 524, 52" CvType="InputBox" DesignTimeRectangle="173, 251, 467, 28" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="44cef117-d5d8-439f-8379-9ef31d9a1bdb" InformativeScreenshot="663215fce203bd34c062d9bdec1647ec.png" Reference="bRXpruAcRUGbSMNmasdgzA/dfKKDLM93UWmMpQyipCwtA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(9) WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayBetweenKeys="50" DisplayName="Type Into 'P'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="77dd2815-e475-499e-8260-41fe1d583ea8" Text="Amma[k(enter)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="55534f78-2694-4d1f-af15-abcf53920de8" ContentHash="-ddzGgO1o0OJdffbbl_Ynw" CvElementArea="115, 238, 524, 52" CvType="InputBox" DesignTimeRectangle="173, 251, 467, 28" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="44cef117-d5d8-439f-8379-9ef31d9a1bdb" InformativeScreenshot="663215fce203bd34c062d9bdec1647ec.png" Reference="bRXpruAcRUGbSMNmasdgzA/dfKKDLM93UWmMpQyipCwtA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(9) WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_3" />
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'P(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="77dd2815-e475-499e-8260-41fe1d583ea8" Text="Hi Amma 👋 This message was sent using UiPath 🤖[k(enter)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="79953054-7c12-49d3-9ef5-8e66e433aeee" ContentHash="cF2OddLuW0e3AUy2jT0o4Q" CvElementArea="672, 950, 1249, 64" CvType="InputBox" DesignTimeRectangle="795, 968, 1055, 27" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='main' tag='P' /&gt;" Guid="eb28ffe0-49ee-467a-ac79-d9251d46787e" InformativeScreenshot="c0b367c111ced544285b80802e889341.png" Reference="bRXpruAcRUGbSMNmasdgzA/r96z8A5nHky7nz8azLJ2JA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(8) WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <upap:ExtractPDFPageRange DisplayName="Extract PDF Page Range" FileName="C:\Users\ganes\Downloads\NLP_Team_16_Detection_OF_Sarcasm_and_Hate_through_Contrastive_and_Expert_Guided_Neural_Models.pdf" sap:VirtualizedContainerService.HintSize="416,164" sap2010:WorkflowViewState.IdRef="ExtractPDFPageRange_1" OutputFileName="C:\Users\ganes\Downloads\frst.pdf" Range="1" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="o_TCQIw5U0mr4A47slDB-Q" IconBase64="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" InformativeScreenshot="613b23ec52c141b9b5b7ad3fcaf058ec.jpg" Reference="bRXpruAcRUGbSMNmasdgzA/o68D-n3gIEONQbNSLiAGHA" Selector="&lt;html app='chrome.exe' title='(9) WhatsApp' /&gt;" Url="https://web.whatsapp.com/" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
